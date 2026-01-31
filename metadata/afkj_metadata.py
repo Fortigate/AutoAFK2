@@ -23,12 +23,12 @@ class AFKJMetadata:
         self.formation: int = 1
         self.load_formations: bool = True
         self.stage_defeats: int = 0
-        self.version: str = "3.3.1b"
+        self.version: str = "3.3.2"
 
         # Quick storage for commonly used regions
         self.regions: dict[str, tuple[int, int, int, int]] = {
             # locate
-            "sunandstars": (770, 40, 100, 100),
+            "sunandstars": (950, 220, 150, 120),
             "main_menu": (900, 1750, 150, 150),
             "menu_activities": (20, 950, 1050, 800),
             "back": (50, 1750, 150, 150),
